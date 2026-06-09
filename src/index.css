@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold-500/30 text-navy-950;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 dark:bg-navy-900/60 backdrop-blur-xl border border-white/20 dark:border-white/10;
+  }
+
+  .glass-card {
+    @apply glass rounded-2xl shadow-xl shadow-navy-950/5 dark:shadow-black/20;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-20 md:py-28;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full
+           bg-navy-950 dark:bg-gold-500 text-white dark:text-navy-950
+           font-semibold text-sm tracking-wide
+           transition-all duration-300
+           hover:bg-navy-800 dark:hover:bg-gold-400
+           hover:shadow-lg hover:shadow-navy-950/20
+           hover:-translate-y-0.5
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full
+           border-2 border-navy-950/20 dark:border-white/20
+           text-navy-950 dark:text-white
+           font-semibold text-sm tracking-wide
+           transition-all duration-300
+           hover:border-gold-500 hover:text-gold-600 dark:hover:text-gold-400
+           hover:-translate-y-0.5
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full
+           bg-gold-500 text-navy-950
+           font-semibold text-sm tracking-wide
+           transition-all duration-300
+           hover:bg-gold-400 hover:shadow-lg hover:shadow-gold-500/30
+           hover:-translate-y-0.5
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-disabled {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full
+           bg-gray-200 dark:bg-navy-800 text-gray-400 dark:text-gray-500
+           font-semibold text-sm tracking-wide cursor-not-allowed opacity-60;
+  }
+
+  .gold-accent {
+    @apply text-gold-500;
+  }
+
+  .heading-display {
+    @apply font-display font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
